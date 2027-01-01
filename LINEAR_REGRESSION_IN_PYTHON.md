@@ -39,7 +39,6 @@ They'll return the regression coefficients for the slope (as a floating point nu
 | `scikit-learn`| No                      | Least Mean Squared (LMS)                             | `LinearRegression().fit(X, y)`              |
 | `scipy`       | No                      | Least Mean Squared (LMS)                             | `stats.linregress(X, y)`                    |
 
-
 ## Robust Regression Options (Better, but More Difficult, Longer)
 
 If we want to avoid squaring those distances, we can use the Least Absolute Deviation (LAD) instead. 
@@ -60,7 +59,6 @@ Here's some popular options that perform this more robust regression.
 | `statsmodels`    | No                      | Quantile Regression (LMD)                            | `smf.quantreg('y ~ x', data)`                         |
 | `numpy`          | No                      | Custom Least Absolute Deviations (LMD)               | `scipy.optimize.minimize`                             |
 
-
 ## Options Using a Different Approach
 
 If we want to find the best fit line, we don't have to use least means squared - or even least absolute deviation. 
@@ -74,5 +72,4 @@ Given the popularity of deep learning, it's  nice to see how these popular techn
 | `torch`       | No                      | Gradient Descent (used in deep learning contexts)  | `torch.optim.SGD` or `torch.nn.Linear`    |
 | `tensorflow`  | No                      | Gradient Descent (used in deep learning contexts)  | `tf.keras.optimizers.SGD`                 |
 | `jax`         | No                      | Gradient Descent (or other methods)                | `jax.numpy.linalg.solve`                  |
-
 
